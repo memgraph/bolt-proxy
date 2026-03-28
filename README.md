@@ -12,6 +12,9 @@
   <a href="https://github.com/memgraph/bolt-proxy">
     <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="build" title="build"/>
   </a>
+  <a href="https://gitcgr.com/memgraph/bolt-proxy" target="_blank" rel="noopener noreferrer">
+    <img src="https://gitcgr.com/badge/memgraph/bolt-proxy.svg" alt="gitcgr" />
+  </a>
 </p>
 
 <p align="center">
